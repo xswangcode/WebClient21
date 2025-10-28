@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: WebClient21
+server:
+  port: 5000
+
+code:
+  webclient:
+    max-connection: 200
+    pending-acquire-max-count: 50
+    pending-acquire-timeout: 5
+
+    webClients:
+      - enable: true
+        name: webClient2 # 这里的名字要和注入的变量的名字一样
+        url: http://192.168.1.129/api/openApi/pic/page
+        appKey: XXXXXXXXXXXXXXXX
+        secretKey: XXXXXXXXXXXXXXXXXXXXX
+        responseTimeout: 10
+        connectionTimeout: 10
+
+      - enable: true
+        name: webClient1
+        url: http://localhost:3000
+        appKey: TESTKEY
+        secretKey: TESTSECRET
+        responseTimeout: 10
+        connectionTimeout: 5
