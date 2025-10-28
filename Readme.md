@@ -2,6 +2,8 @@
 
 轻量化 Spring Boot WebClient 封装示例，提供 GET/POST 调用、日志统一管理及连接池支持，便于快速集成外部 REST API。
 
+# 版本：jdk21 + springboot3.5.7
+
 ---
 
 ## 功能
@@ -21,7 +23,7 @@
 ```yaml
 code:
   webclient:
-    xxx: xxx
+    xxx: xxx # 公共参数
     webClients:
       - enable: true
         name: webClient1
